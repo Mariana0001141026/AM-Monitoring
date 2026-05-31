@@ -1,0 +1,590 @@
+/* RESET GERAL
+   Remove estilos padrão e define fonte principal*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Estilo base da página */
+body {
+  background: #f2f2f2;
+  color: #111;
+}
+
+/* Container principal da aplicação */
+.app {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* SIDEBAR
+   Menu lateral do sistema*/
+
+.sidebar {
+  width: 205px;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(120,0,0,0.86),
+      rgba(210,0,0,0.9)
+    ),
+
+    url(
+"https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80"
+);
+
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+
+  padding: 20px 13px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Área do usuário */
+.userBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 34px;
+
+  font-size: 14px;
+  font-weight: 900;
+}
+
+/* Avatar */
+.avatar {
+  width: 48px;
+  height: 48px;
+
+  background: #2196f3;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+}
+
+.bigAvatar {
+  width: 82px;
+  height: 82px;
+
+  margin: auto;
+}
+
+/* Navegação lateral */
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Itens do menu */
+.menuItem {
+  background: transparent;
+  border: none;
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  text-align: left;
+
+  font-size: 11px;
+  font-weight: 900;
+
+  cursor: pointer;
+
+  padding: 8px 6px;
+
+  border-radius: 4px;
+
+  text-transform: uppercase;
+
+  letter-spacing: .2px;
+}
+
+.menuItem:hover,
+.menuItem.active {
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      .22
+    );
+}
+
+/* Botão sair */
+.sair {
+  margin-top: auto;
+
+  background: transparent;
+
+  border: none;
+
+  color: white;
+
+  display: flex;
+
+  gap: 8px;
+
+  align-items: center;
+
+  font-weight: 900;
+
+  cursor: pointer;
+
+  text-transform: uppercase;
+}
+
+/* ÁREA PRINCIPAL */
+
+.content {
+  flex: 1;
+
+  padding: 18px 26px;
+}
+
+/* Barra superior */
+.topbar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 19px;
+}
+
+.topbar h1 {
+  color: #83000b;
+
+  font-size: 34px;
+
+  font-weight: 900;
+
+  letter-spacing: -1px;
+}
+
+.topActions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+}
+
+/* Notificações */
+.bell {
+  position: relative;
+
+  color: #d60000;
+}
+
+.bell span {
+  position: absolute;
+
+  top: -12px;
+
+  right: -13px;
+
+  background: red;
+
+  color: white;
+
+  font-size: 10px;
+
+  padding: 3px 6px;
+
+  border-radius: 50%;
+}
+
+/* GRIDS
+   Organização do dashboard*/
+
+.cardsGrid,
+.threeGrid,
+.twoGrid,
+.bottomGrid,
+.equipGridFull {
+  display: grid;
+
+  gap: 11px;
+}
+
+.cardsGrid {
+  grid-template-columns:
+    repeat(
+      4,
+      1fr
+    );
+}
+
+.threeGrid {
+  grid-template-columns:
+    repeat(
+      3,
+      1fr
+    );
+
+  margin-bottom: 13px;
+}
+
+.twoGrid {
+  grid-template-columns:
+    repeat(
+      2,
+      1fr
+    );
+
+  margin-bottom: 13px;
+}
+
+.bottomGrid {
+  grid-template-columns:
+    1.45fr 1fr;
+
+  margin-top: 13px;
+
+  gap: 28px;
+}
+
+.equipGridFull {
+  grid-template-columns:
+    repeat(
+      3,
+      1fr
+    );
+}
+
+/* CARDS E PAINÉIS*/
+
+.card,
+.panel {
+
+  background: white;
+
+  border:
+    1px solid
+    #e4e4e4;
+
+  box-shadow:
+    0 2px 7px
+    rgba(
+      0,
+      0,
+      0,
+      .035
+    );
+}
+
+.card {
+  min-height: 126px;
+
+  padding: 18px;
+}
+
+.panel {
+  padding: 18px;
+
+  position: relative;
+}
+
+.card h3,
+.panel h2 {
+
+  font-size: 15px;
+
+  font-weight: 900;
+
+  margin-bottom: 16px;
+
+  text-transform: uppercase;
+}
+
+/* Valores principais */
+.big {
+  font-size: 35px;
+
+  font-weight: 900;
+
+  margin-bottom: 12px;
+}
+
+/* Cores auxiliares */
+.red {
+  color: #87000b;
+}
+
+.greenText {
+  color: #83b866;
+}
+
+.orange {
+  color: #ffae25;
+}
+
+.muted {
+  color: #555;
+}
+
+/* STATUS */
+
+.status {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-size: 31px;
+
+  font-weight: 900;
+}
+
+.status span {
+
+  width: 46px;
+
+  height: 46px;
+
+  border-radius: 50%;
+}
+
+.status.green {
+  color: #87b96c;
+}
+
+.status.green span {
+  background: #87b96c;
+}
+
+.status.redStatus {
+  color: #87000b;
+}
+
+.status.redStatus span {
+  background: #87000b;
+}
+
+/* ALERTAS*/
+
+.alertsPanel {
+  min-height: 292px;
+}
+
+.alertLine {
+  display: grid;
+
+  grid-template-columns:
+    80px
+    1fr
+    92px;
+
+  gap: 10px;
+
+  margin-bottom: 19px;
+}
+
+/* BOTÕES*/
+
+.primaryButton,
+.addButton,
+.filters button,
+.loginButton {
+
+  background: #960000;
+
+  color: white;
+
+  border: none;
+
+  padding: 13px 24px;
+
+  font-weight: 900;
+
+  cursor: pointer;
+
+  text-transform: uppercase;
+}
+
+/* TABELAS E FILTROS */
+
+.filters {
+  background: white;
+
+  padding: 15px;
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 13px;
+
+  border:
+    1px solid
+    #e4e4e4;
+}
+
+input,
+select,
+.select {
+
+  padding: 12px;
+
+  border:
+    1px solid
+    #d9d9d9;
+
+  width: 100%;
+}
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 13px;
+
+  border-bottom:
+    1px solid
+    #eee;
+}
+
+/* MONITORAMENTO*/
+
+.gauge {
+
+  font-size: 56px;
+
+  color: #87000b;
+
+  font-weight: 900;
+
+  text-align: center;
+}
+
+.steps {
+  display: flex;
+
+  justify-content: space-around;
+
+  margin-bottom: 25px;
+}
+
+/* PERFIL */
+
+.profilePic {
+
+  width: 150px;
+
+  height: 150px;
+
+  border:
+    2px solid
+    #222;
+
+  border-radius: 50%;
+
+  margin: auto;
+}
+
+/* LOGIN*/
+
+.loginPage {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background:
+    linear-gradient(
+      rgba(120,0,0,.87),
+      rgba(210,0,0,.91)
+    ),
+
+url(
+"https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+);
+
+  background-size: cover;
+}
+
+.loginCard {
+
+  width: 390px;
+
+  background: white;
+
+  padding: 36px;
+
+  box-shadow:
+    0 16px 38px
+    rgba(
+      0,
+      0,
+      0,
+      .32
+    );
+}
+
+/* RESPONSIVIDADE */
+
+@media(max-width:1000px){
+
+.cardsGrid,
+.threeGrid,
+.twoGrid,
+.bottomGrid,
+.equipGridFull{
+
+grid-template-columns:
+1fr 1fr;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.app{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+}
+
+.cardsGrid,
+.threeGrid,
+.twoGrid,
+.bottomGrid,
+.equipGridFull{
+
+grid-template-columns:
+1fr;
+
+}
+
+}
